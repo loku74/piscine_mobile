@@ -1,0 +1,29 @@
+name: advanced_diary_app
+description: "A new Flutter project."
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  cupertino_icons: ^1.0.9
+  flutter:
+    sdk: flutter
+  flutter_dotenv: ^5.2.1
+  flutter_svg: ^2.3.0
+  google_sign_in: ^7.2.0
+  intl: ^0.20.3
+  supabase_flutter: ^2.15.1
+  table_calendar: ^3.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icons/
+    - .env
